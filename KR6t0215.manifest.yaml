@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0215/v1
+canonical_location: https://kanripo.org/bkk/KR6t0215/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0215_001.yaml, hash: 'sha256:754537c4178d6aa68a549eeeb52594afc4f202c06a4c558610762b9763e84cec'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0215_001.markers.yaml, hash: 'sha256:51da49e3f3ff78fd9bb45966ad8f7346088b59c250376554adc36a5e0ded3330'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2106
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0215_T_001-0915b03.h.1
+    span:
+    - body
+    - 0
+    - 2106
+  label: 僞書論一卷
+  type: section
+  level: 2
+metadata:
+  title: 僞書論
+  identifiers:
+    krp: KR6t0215
+    canon: T
+    vol: '78'
+    'no': '2509'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0215.xml
+  edition:
+    short: bkk
+hash: sha256:c7598a84ad63865a95c9722891f4f640e2cda3de681383099014798a26f208f4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
